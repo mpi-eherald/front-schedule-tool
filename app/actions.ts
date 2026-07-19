@@ -1,6 +1,9 @@
 "use server";
 
-import client from "@/lib/mongodb";
+import client from "@/lib/mongodb"
+import dns from 'node:dns'
+
+dns.setServers(['1.1.1.1', '8.8.8.8'])
 
 export async function testDatabaseConnection() {
   let isConnected = false;
