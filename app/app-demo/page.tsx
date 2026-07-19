@@ -54,7 +54,7 @@ export default async function Home() {
         </div>
         {isConnected ? (
           <h2 className="text-lg text-green-500">
-            You are connected to MongoDB!
+            You are connected to MongoDB.
           </h2>
         ) : (
           <h2 className="text-lg text-red-500">
